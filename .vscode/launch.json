@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "UC1PalindromeCheckerApp",
+            "request": "launch",
+            "mainClass": "UC1PalindromeCheckerApp",
+            "projectName": "PalindromeCheckerApp_41223dce"
+        },
+        {
+            "type": "java",
+            "name": "UC2PalindromeCheckerApp",
+            "request": "launch",
+            "mainClass": "UC2PalindromeCheckerApp",
+            "projectName": "PalindromeCheckerApp_41223dce"
+        },
+        {
+            "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"

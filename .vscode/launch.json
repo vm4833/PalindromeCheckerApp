@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "UC4PalindromeCheckerApp",
+            "request": "launch",
+            "mainClass": "UC4PalindromeCheckerApp",
+            "projectName": "PalindromeCheckerApp_41223dce"
+        },
+        {
+            "type": "java",
             "name": "UC1PalindromeCheckerApp",
             "request": "launch",
             "mainClass": "UC1PalindromeCheckerApp",
